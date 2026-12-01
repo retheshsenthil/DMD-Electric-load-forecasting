@@ -1,5 +1,4 @@
 # DMD-Electric-load-forecasting
-# DMD-Electric-load-forecasting
 
 ## Overview
 This project implements **Dynamic Mode Decomposition (DMD)** and **Dynamic Mode Decomposition with Control (DMDc)** to forecast Indian electric power demand across short-term (**24-hour**) and medium-term (**168-hour / 7-day**) horizons. 
